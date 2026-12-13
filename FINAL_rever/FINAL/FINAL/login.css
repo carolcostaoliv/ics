@@ -1,0 +1,31 @@
+.login{
+    margin: 2em auto;
+    padding: 2em;
+    max-width: 20em;
+    background-color: #182434;
+    border-radius: 0.5em;
+}
+.formulario {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    margin-right: 20px;
+}
+.env.log{
+    margin-top: 10px;
+}
+input {
+    color: white;
+    width: 100%;
+    padding: 10px;
+    background-color: #182434;
+    border: 1px solid #1e3a4c;
+    border-radius: 0.5em;
+    margin-top: 1em;
+}
+input[type="submit"]{
+    cursor:pointer;
+    background-color: #1e3a4c;
+    color: white;
+    padding: 5px;
+}

@@ -1,0 +1,39 @@
+
+h1{
+    padding-bottom: 5px;
+}
+.sinopse{
+    padding-left: 2em;
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+.paragrafo{
+    font-size: 1.1em;
+    padding-bottom: 0.5em;
+    width: 60%;
+    text-indent: 2em;
+}
+.paragrafo2{
+    font-size: 1.1em;
+    padding-bottom: 0.5em;
+    width: 95%;
+    text-indent: 2em;
+}
+main{
+    color: white;
+    padding-left: 2em;
+    margin-top: 1em;
+    background-color: #182434;
+}
+.imag_main{
+    text-align: right;
+    overflow: hidden;
+    float: right;
+    width: 100vh;
+    margin: 0%;
+    padding-right: 0;
+}
+
+.imag_main img{
+    width: 53.8em;
+}

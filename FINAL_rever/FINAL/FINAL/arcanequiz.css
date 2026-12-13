@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.quiz{
+    margin: 1em auto;
+    padding: 2em;
+    max-width: 50em;
+    background-color: #182434;
+    color: rgb(255, 255, 255);
+    border-radius: 0.5em;
+}
+.formulario {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    margin-right: 20px;
+}
+input {
+    padding: 10px;
+    background-color: #182434;
+    border: 1px solid #1e3a4c;
+    border-radius: 0.5em;
+    color: white;
+    margin-top: 1em;
+}
+input[type="submit"]{
+    margin-top: 15px;
+    width: 100%;
+    cursor:pointer;
+    background-color: #1e3a4c;
+    color: white;
+    padding: 5px;
+}
+input[type="radio"]{
+    background-color: #182434;
+    border-color: #1e3a4c;
+}
+

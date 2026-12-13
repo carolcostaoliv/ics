@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.flex {
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-start;
+    margin-bottom: 4em;
+    width: 70em;
+}
+.texto{
+    background-color: #182434;
+    padding: 2em;
+    border-radius: 1em;
+    margin-right: 2em;
+}
+main{
+    padding: 2em;
+    margin: 0 auto;
+    width: 90em;
+}
+h1{
+    margin-bottom: 0.5em;
+}
+p{
+    font-size: 1.2em;
+}
+h1{
+    font-size: 2.5em;
+}
+.texto{
+    width: 30em;
+}
+#cait{
+    width: 20em;
+}
+#Powder{
+    width: 20em;
+}

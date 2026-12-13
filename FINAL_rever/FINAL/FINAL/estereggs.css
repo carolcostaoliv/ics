@@ -1,0 +1,26 @@
+
+.fundo{
+    background-color: #182434;
+    margin-left: 5em;
+    margin-right: 5em;
+    margin-top: 1em;
+    padding: 2em;
+    display: flex;
+    border-radius: 1em;
+}
+.texto{
+    padding-left: 2em;
+    font-size: 1.2em;
+}
+.imagens{
+    width: 22em;
+}
+.huck{
+    width: 15em;
+}
+.morte{
+    width: 15em;
+}
+p{
+    padding-top: 0.5em;
+}
